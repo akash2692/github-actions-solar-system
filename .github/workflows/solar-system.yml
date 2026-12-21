@@ -27,6 +27,10 @@ jobs:
 
         - name: Install Dependencies
           run: npm install
+          env:
+            MONGO_URI: ${{ vars.MONGO_URI }}
+            MONGO_USERNAME: ${{ vars.MONGO_USERNAME }}
+            MONGO_PASSWORD: ${{ secrets.MONGO_PASSWORD }}
     
         - name: Unit Testing
           run: npm test
