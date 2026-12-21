@@ -1,5 +1,5 @@
 name: Solar System Workflow
-
+#adding new npm version
 on: 
   workflow_dispatch:
   push:
